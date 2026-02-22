@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: sans-serif;
+}
+
+body {
+  background-image: url("../img/istockphoto-950354934-612x612.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 1000px;
+  width: 100%;
+}
+
+P {
+  font-size: 16px;
+}
+
+.header {
+  background-color: #333300;
+  border-radius: 10px;
+  color: lightgrey; 
+  font-size: 12px;
+  height: 60px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding: 1px;
+  opacity: 1.0;
+  text-align: center;
+}
+
+.row::after {
+  clear: both;            /* zorgt dat er geen content links en rechts naast komt */     
+  content: " ";           /* geen inhoud na laatste rij */
+  display: table;         /* tabel vorm */  
+}
+
+.left, .middle {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.right {
+  width: 100%;
+  margin-bottom: 80px;
+}
+
+#message-section {
+  background-color: #99CC66;
+  border-radius: 10px;
+  color: #990000;
+  font-size: 12px;
+  height: 250px;
+  margin: auto auto;
+  opacity: 0.9;
+  padding: 16px;
+  text-align: center;
+  width: 85%;
+}
+
+#cards-section {
+  background-color: #99CC66;
+  border-radius: 10px;
+  color: #990000;
+  font-size: 12px;
+  height: 500px;
+  margin: auto auto;
+  opacity: 0.9;
+  padding: 16px;
+  text-align: left;
+  width: 85%;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  color: lightgrey;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 16px;
+  margin-bottom: 20px;
+  margin-right: 20px; 
+  margin-top: 20px;  
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+#dealCardsBtn {
+  background-color: #3399CC;
+}
+
+#passBtn {
+  background-color: #CC0000;
+}
+
+#resetBtn {
+  background-color: orange;
+}
+
+#scores-section {
+  background-color: #FFCC33;
+  border-radius: 10px;
+  color: #990000;
+  font-size: 12px;
+  height: 250px;
+  margin: auto auto;
+  opacity: 0.9;
+  padding: 16px;
+  text-align: center;
+  width: 85%;
+}
+
+#scores {
+  border-spacing: 25px;
+  font-size: 20px;
+  margin: auto auto;
+}
+
+.footer {
+  background-color: #333300;
+  border-radius: 10px;
+  color: lightgrey;
+  font-size: 16px; 
+  height: 60px;
+  position: fixed;
+  bottom : 0;
+  left: 20px; 
+  right: 20px;
+  opacity: 1.0;
+  padding: 1px;
+  text-align: center;
+}
+
+[class*="col-"] {
+  float: left;
+  padding: 15px;
+}
+
+/* --------------EXTRA SMALL SCREENS--------------------- */
+@media only screen and (max-width: 576px) {
+  .col-es-1 {width: 8.33%;}
+  .col-es-2 {width: 16.66%;}
+  .col-es-3 {width: 25%;}
+  .col-es-4 {width: 33.33%;}
+  .col-es-5 {width: 41.66%;}
+  .col-es-6 {width: 50%;}
+  .col-es-7 {width: 58.33%;}
+  .col-es-8 {width: 66.66%;}
+  .col-es-9 {width: 75%;}
+  .col-es-10 {width: 83.33%;}
+  .col-es-11 {width: 91.66%;}
+  .col-es-12 {width: 100%;}
+}
+
+/* --------------SMALL SCREENS--------------------------- */
+@media only screen and (min-width: 576px) {
+  .col-s-1 {width: 8.33%;}
+  .col-s-2 {width: 16.66%;}
+  .col-s-3 {width: 25%;}
+  .col-s-4 {width: 33.33%;}
+  .col-s-5 {width: 41.66%;}
+  .col-s-6 {width: 50%;}
+  .col-s-7 {width: 58.33%;}
+  .col-s-8 {width: 66.66%;}
+  .col-s-9 {width: 75%;}
+  .col-s-10 {width: 83.33%;}
+  .col-s-11 {width: 91.66%;}
+  .col-s-12 {width: 100%;}
+}
+
+/* --------------MEDIUM SCREENS-------------------------- */
+@media only screen and (min-width: 768px) {
+  .col-m-1 {width: 8.33%;}
+  .col-m-2 {width: 16.66%;}
+  .col-m-3 {width: 25%;}
+  .col-m-4 {width: 33.33%;}
+  .col-m-5 {width: 41.66%;}
+  .col-m-6 {width: 50%;}
+  .col-m-7 {width: 58.33%;}
+  .col-m-8 {width: 66.66%;}
+  .col-m-9 {width: 75%;}
+  .col-m-10 {width: 83.33%;}
+  .col-m-11 {width: 91.66%;}
+  .col-m-12 {width: 100%;}
+}
+
+/* --------------LARGE SCREENS--------------------------- */
+@media only screen and (min-width: 992px) {
+  .col-l-1 {width: 8.33%;}
+  .col-l-2 {width: 16.66%;}
+  .col-l-3 {width: 25%;}
+  .col-l-4 {width: 33.33%;}
+  .col-l-5 {width: 41.66%;}
+  .col-l-6 {width: 50%;}
+  .col-l-7 {width: 58.33%;}
+  .col-l-8 {width: 66.66%;}
+  .col-l-9 {width: 75%;}
+  .col-l-10 {width: 83.33%;}
+  .col-l-11 {width: 91.66%;}
+  .col-l-12 {width: 100%;}
+}
+
+/* --------------EXTRA LARGE SCREENS--------------------- */
+@media only screen and (min-width: 1200px) {
+  .col-el-1 {width: 8.33%;}
+  .col-el-2 {width: 16.66%;}
+  .col-el-3 {width: 25%;}
+  .col-el-4 {width: 33.33%;}
+  .col-el-5 {width: 41.66%;}
+  .col-el-6 {width: 50%;}
+  .col-el-7 {width: 58.33%;}
+  .col-el-8 {width: 66.66%;}
+  .col-el-9 {width: 75%;}
+  .col-el-10 {width: 83.33%;}
+  .col-el-11 {width: 91.66%;}
+  .col-el-12 {width: 100%;}
+}
+
+
